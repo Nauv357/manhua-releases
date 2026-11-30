@@ -1,13 +1,13 @@
 {
-    "version":  "0.1.73",
+    "version":  "0.1.74",
     "apk":  {
-                "name":  "Rylune-0.1.73-release.apk",
-                "size":  16786021,
-                "sha256":  "938fbe590ce44ed819c055443c72c434abfba355bd0d70a0819ffff147ffc585",
+                "name":  "Rylune-0.1.74-release.apk",
+                "size":  16802833,
+                "sha256":  "117b31578dea810110928c6d5257ffa921e9a9d232b2f489abc219c34fd61212",
                 "urls":  [
-                             "https://github.com/Nauv357/manhua-releases/releases/download/v0.1.73/Rylune-0.1.73-release.apk",
-                             "https://gcore.jsdelivr.net/gh/Nauv357/manhua-releases@apk/Rylune-0.1.73-release.apk"
+                             "https://github.com/Nauv357/manhua-releases/releases/download/v0.1.74/Rylune-0.1.74-release.apk",
+                             "https://gcore.jsdelivr.net/gh/Nauv357/manhua-releases@apk/Rylune-0.1.74-release.apk"
                          ]
             },
-    "notes":  "## Rylune 0.1.73\n\n侧边栏的「AI 推荐」现在能真的查东西了：会看书架、搜拷贝源、查章节。\n\n- 设置 → AI 助手：填 DeepSeek 的 Key 就能用，默认模型 deepseek-flash，也可以换 deepseek-chat / deepseek-reasoner。Key 只存在本机、加密保存，不会进备份文件。\n- 它能调三个只读工具：查你的书架（书名、页数、读到第几页、在哪个文件夹）、搜拷贝漫画（确认真有这本书）、查某部作品的章节概况（总话数、最新一话）。\n- 回答下面会标一行「查了：…」，能看出它是靠真实查询还是凭印象说的。\n- 它看不到图片、不知道你的账号收藏，也不会替你下载或改书架。\n- 目前是整段返回（不逐字流式），下一版再接流式输出。"
+    "notes":  "## Rylune 0.1.74\n\nAI 推荐变快了：不再为了推荐去翻拷贝源，书名可以点开现查。\n\n- 以前每推荐一部都去拷贝源搜一遍、再查章节，又慢又只覆盖拷贝有的书。现在推荐只用模型自己的知识（题材、作者、大概篇幅），不再联网翻源。\n- 回答里的《书名》变成了可以点的胶囊：对哪部感兴趣，点一下才去源里查「共多少话、最新到哪、开头是什么」，不占 AI 的等待时间。\n- 只有你问到\"最近/最新/完结/动画化\"这类时效信息时，才会真的联网搜一次，并在回答里标出来源。\n- 顺手修掉两个稳定性问题：工具调用被截断时 DeepSeek 会直接报协议错误；最后一轮去工具时模型会把内部标记当正文吐出来。\n- 工具从三个减到一个（只看书架），轮次上限从 4 降到 2，失败时也给得出人话。"
 }
