@@ -1,13 +1,13 @@
 {
-    "version":  "0.1.72",
+    "version":  "0.1.73",
     "apk":  {
-                "name":  "Rylune-0.1.72-release.apk",
-                "size":  16436812,
-                "sha256":  "ca13f41234ce1f3a445975eca41f9917a28440a6f18a87b63315344c7d18441d",
+                "name":  "Rylune-0.1.73-release.apk",
+                "size":  16786021,
+                "sha256":  "938fbe590ce44ed819c055443c72c434abfba355bd0d70a0819ffff147ffc585",
                 "urls":  [
-                             "https://github.com/Nauv357/manhua-releases/releases/download/v0.1.72/Rylune-0.1.72-release.apk",
-                             "https://gcore.jsdelivr.net/gh/Nauv357/manhua-releases@apk/Rylune-0.1.72-release.apk"
+                             "https://github.com/Nauv357/manhua-releases/releases/download/v0.1.73/Rylune-0.1.73-release.apk",
+                             "https://gcore.jsdelivr.net/gh/Nauv357/manhua-releases@apk/Rylune-0.1.73-release.apk"
                          ]
             },
-    "notes":  "## Rylune 0.1.72\n\n重装后不用再手动找备份了：应用会自己发现并问你要不要恢复。\n\n- 自动备份现在**默认打开**，文件写在「下载/RyluneBackup」，不用授权、不用你记着点。只要书架、文件夹、阅读位置有改动，5 秒后就落盘一份。\n- 备份最多留 3 份，旧的自动删掉（原来留 7 份，占地方又没用）。\n- 新装/重装后第一次打开，如果发现设备上的书架和历史是空的、而备份目录里有东西，会直接问一句「要现在恢复吗？」——点恢复就回来了。\n- 点过「不要」就永久记住，以后不再打扰。\n- 「从备份恢复…」还是留在设置里，随时可以自己挑一份。"
+    "notes":  "## Rylune 0.1.73\n\n侧边栏的「AI 推荐」现在能真的查东西了：会看书架、搜拷贝源、查章节。\n\n- 设置 → AI 助手：填 DeepSeek 的 Key 就能用，默认模型 deepseek-flash，也可以换 deepseek-chat / deepseek-reasoner。Key 只存在本机、加密保存，不会进备份文件。\n- 它能调三个只读工具：查你的书架（书名、页数、读到第几页、在哪个文件夹）、搜拷贝漫画（确认真有这本书）、查某部作品的章节概况（总话数、最新一话）。\n- 回答下面会标一行「查了：…」，能看出它是靠真实查询还是凭印象说的。\n- 它看不到图片、不知道你的账号收藏，也不会替你下载或改书架。\n- 目前是整段返回（不逐字流式），下一版再接流式输出。"
 }
