@@ -1,13 +1,13 @@
 {
-    "version":  "0.1.71",
+    "version":  "0.1.72",
     "apk":  {
-                "name":  "Rylune-0.1.71-release.apk",
-                "size":  16436544,
-                "sha256":  "1b29dadcfc7299c0030bdd981a15c86db9682700d533e0c6d7ffb14569cc6853",
+                "name":  "Rylune-0.1.72-release.apk",
+                "size":  16436812,
+                "sha256":  "ca13f41234ce1f3a445975eca41f9917a28440a6f18a87b63315344c7d18441d",
                 "urls":  [
-                             "https://github.com/Nauv357/manhua-releases/releases/download/v0.1.71/Rylune-0.1.71-release.apk",
-                             "https://gcore.jsdelivr.net/gh/Nauv357/manhua-releases@apk/Rylune-0.1.71-release.apk"
+                             "https://github.com/Nauv357/manhua-releases/releases/download/v0.1.72/Rylune-0.1.72-release.apk",
+                             "https://gcore.jsdelivr.net/gh/Nauv357/manhua-releases@apk/Rylune-0.1.72-release.apk"
                          ]
             },
-    "notes":  "## Rylune 0.1.71\n\n自动备份默认开启（写「下载/RyluneBackup」，免授权），恢复也能在应用里一步完成。\n\n- Android 没有「卸载时保留数据」这个选项，卸载会连内部数据一起删。所以备份必须写到应用之外——现在默认写到系统「下载/RyluneBackup」，用的是媒体库写入，Android 10 以上不需要任何权限、也不用你先选文件夹。\n- 改完书架、文件夹、阅读历史或阅读位置，几秒内会自动写一份，只保留最近 7 份，每份几十 KB。想放网盘同步盘或 SD 卡就「换到自定义文件夹…」，想改回来点「回到默认位置」。\n- 恢复：设置 → 数据与备份 → 「从备份恢复…」，直接列出默认目录里的备份（按时间排序），点一下就恢复；有些机型的文件选择器会把 .json 藏起来，所以不再依赖它。\n- 想从网盘、U 盘、别的目录挑文件时，仍然可以用「导入…」。恢复前会先显示这份备份里有多少本书、多少个文件夹、多少条历史，再让你选「合并」还是「替换」。\n- 若系统开了应用备份（Android 的 Auto Backup / 各家云服务），重装后也可能自动恢复；这条走系统，不保证每台机器都有。"
+    "notes":  "## Rylune 0.1.72\n\n重装后不用再手动找备份了：应用会自己发现并问你要不要恢复。\n\n- 自动备份现在**默认打开**，文件写在「下载/RyluneBackup」，不用授权、不用你记着点。只要书架、文件夹、阅读位置有改动，5 秒后就落盘一份。\n- 备份最多留 3 份，旧的自动删掉（原来留 7 份，占地方又没用）。\n- 新装/重装后第一次打开，如果发现设备上的书架和历史是空的、而备份目录里有东西，会直接问一句「要现在恢复吗？」——点恢复就回来了。\n- 点过「不要」就永久记住，以后不再打扰。\n- 「从备份恢复…」还是留在设置里，随时可以自己挑一份。"
 }
